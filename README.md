@@ -13,7 +13,7 @@ This project benchmarks 7 Python ORMs across 3 databases:
 | **SQLAlchemy 2.0** | async | Most popular |
 | **Tortoise ORM** | async | Django-like async |
 | **Piccolo** | async | Modern typed ORM |
-| **Peewee** | sync→async | Lightweight |
+| **Peewee** | async | Lightweight |
 | **SQLModel** | async | Pydantic-based |
 
 Raw drivers (asyncpg, aiomysql, aiosqlite) are also tested as baseline.

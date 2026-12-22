@@ -1,7 +1,6 @@
 from datetime import datetime
 
 from peewee import (
-    Model,
     CharField,
     IntegerField,
     BooleanField,
@@ -9,13 +8,10 @@ from peewee import (
     ForeignKeyField,
     TextField,
 )
+from playhouse.pwasyncio import AsyncModel
 
 
-# Database proxy - will be set during setup
-db_proxy = None
-
-
-class BaseModel(Model):
+class BaseModel(AsyncModel):
     """Base model for all models."""
 
     class Meta:
